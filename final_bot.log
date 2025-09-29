@@ -1,0 +1,56 @@
+nohup: ignoring input
+2025-09-26 20:33:36,594 - __main__ - INFO - 🚀 Запуск Telegram бота...
+2025-09-26 20:33:36,636 - __main__ - INFO - ✅ Обработчики настроены, запускаем polling...
+2025-09-26 20:33:36,917 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getMe "HTTP/1.1 200 OK"
+2025-09-26 20:33:37,009 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/deleteWebhook "HTTP/1.1 200 OK"
+2025-09-26 20:33:37,010 - telegram.ext.Application - INFO - Application started
+2025-09-26 20:33:47,273 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getUpdates "HTTP/1.1 200 OK"
+2025-09-26 20:33:57,360 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getUpdates "HTTP/1.1 200 OK"
+2025-09-26 20:34:07,447 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getUpdates "HTTP/1.1 200 OK"
+2025-09-26 20:34:17,534 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getUpdates "HTTP/1.1 200 OK"
+2025-09-26 20:34:27,621 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getUpdates "HTTP/1.1 200 OK"
+2025-09-26 20:34:37,709 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getUpdates "HTTP/1.1 200 OK"
+2025-09-26 20:34:47,796 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getUpdates "HTTP/1.1 200 OK"
+2025-09-26 20:34:57,883 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getUpdates "HTTP/1.1 200 OK"
+2025-09-26 20:35:07,974 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getUpdates "HTTP/1.1 200 OK"
+2025-09-26 20:35:18,062 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getUpdates "HTTP/1.1 200 OK"
+2025-09-26 20:35:28,150 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getUpdates "HTTP/1.1 200 OK"
+2025-09-26 20:35:38,239 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getUpdates "HTTP/1.1 200 OK"
+2025-09-26 20:35:48,326 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getUpdates "HTTP/1.1 200 OK"
+2025-09-26 20:35:58,413 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getUpdates "HTTP/1.1 200 OK"
+2025-09-26 20:36:08,502 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getUpdates "HTTP/1.1 200 OK"
+2025-09-26 20:36:18,590 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getUpdates "HTTP/1.1 200 OK"
+2025-09-26 20:36:28,678 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getUpdates "HTTP/1.1 200 OK"
+2025-09-26 20:36:38,765 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getUpdates "HTTP/1.1 200 OK"
+2025-09-26 20:36:48,853 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getUpdates "HTTP/1.1 200 OK"
+2025-09-26 20:36:58,939 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getUpdates "HTTP/1.1 200 OK"
+2025-09-26 20:37:08,927 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8369959475:AAEc7g_jRX-Up9qltF-vvbhG1OLotOWZIls/getUpdates "HTTP/1.1 200 OK"
+2025-09-26 20:37:08,927 - telegram.ext.Application - INFO - Application is stopping. This might take a moment.
+2025-09-26 20:37:08,929 - telegram.ext.Application - INFO - Application.stop() complete
+Traceback (most recent call last):
+  File "/workspace/bot/final_bot.py", line 215, in <module>
+    asyncio.run(main())
+  File "/tmp/.venv/lib/python3.12/site-packages/nest_asyncio.py", line 30, in run
+    return loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/.venv/lib/python3.12/site-packages/nest_asyncio.py", line 98, in run_until_complete
+    return f.result()
+           ^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/futures.py", line 203, in result
+    raise self._exception.with_traceback(self._exception_tb)
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 314, in __step_run_and_handle_result
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/workspace/bot/final_bot.py", line 210, in main
+    await application.run_polling()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/.venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 818, in run_polling
+    return self.__run(
+           ^^^^^^^^^^^
+  File "/tmp/.venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 1022, in __run
+    loop.close()
+  File "/usr/local/lib/python3.12/asyncio/unix_events.py", line 68, in close
+    super().close()
+  File "/usr/local/lib/python3.12/asyncio/selector_events.py", line 101, in close
+    raise RuntimeError("Cannot close a running event loop")
+RuntimeError: Cannot close a running event loop
